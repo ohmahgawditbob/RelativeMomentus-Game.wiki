@@ -7,4 +7,4 @@ Progress of the game development can be found [here](https://github.com/ohmahgaw
 
 ![#27ce27](https://placehold.it/12/27ce27/000000?text=+) = Complete
 
-If you have any suggestions for what should be added to the to-do list, post an issue in this link.
+If you have any suggestions for what should be added to the to-do list, post an [issue](https://github.com/ohmahgawditbob/RelativeMomentus-Game/issues) in this link.

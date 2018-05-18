@@ -1,1 +1,1 @@
-If you have any suggestions for what should be added to the to-do list, post an issue in this link.
+If you have any suggestions for what should be added to the to-do list, post an [issue](https://github.com/ohmahgawditbob/RelativeMomentus-Game/issues) in this link.
